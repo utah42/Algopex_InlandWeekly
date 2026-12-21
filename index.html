@@ -1,8 +1,9 @@
 <!DOCTYPE html>
+
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Inland生产周报目录</title>
 <style>
 :root { --brand:#0a3d5c; --muted:#5b6c7d; --line:#c5d2de; --bg:#e8eef4; --surface:#f7fafc; }
@@ -29,37 +30,48 @@ col.c-num { width: 10.8%; }
 a { color: var(--brand); font-weight: 600; text-decoration: none; }
 a:hover { text-decoration: underline; }
 .foot { margin-top: 1rem; font-size: .75rem; color: var(--muted); }
+tr.week-row { position:relative; cursor:pointer; }
+tr.week-row td:first-child a.week-link { color:inherit; text-decoration:none; font-weight:700; }
+tr.week-row td:first-child a.week-link::after { content:""; position:absolute; inset:0; z-index:2; }
+tr.week-row:hover { background:#e4f0f8; }
+tr.week-row:focus-within { outline:2px solid #0a3d5c; outline-offset:-2px; }
+tr.start-week-row { background:#e8f6ef; box-shadow:inset 4px 0 #169b70; }
+tr.start-week-row:hover { background:#d6f0e3; }
+.start-week-badge {display:inline-block; margin-left:9px; padding:3px 9px; border-radius:12px; background:#087c5b; color:white; font-size:12px; font-weight:700; vertical-align:middle; white-space:nowrap;}
 </style>
-</head>
+<style>
+/* W49: official project kickoff week */
+tr.project-start td, tr.project-start td:first-child, tr.project-start td:first-child a.week-link {color:#b42318!important;font-weight:700;}
+tr.project-start {background:#fff1f0!important;box-shadow:inset 4px 0 #b42318;}
+tr.project-start:hover {background:#ffe3e0!important;}
+.project-start-badge {display:inline-block;padding:2px 6px;margin-left:5px;border-radius:4px;background:#b42318;color:white!important;font-size:.69rem;white-space:nowrap;}
+</style></head>
 <body>
 <div class="wrap">
-  <h1>Inland生产周报目录（2026-09-21 ~ 2026-12-06）</h1>
-  <p class="lede">按生产日志数据生成；双机台 23MR6922 / 23MR6923。</p>
-  <div class="panel">
-    <table>
-      <colgroup>
-        <col class="c-week" />
-        <col class="c-date" />
-        <col class="c-num" /><col class="c-num" /><col class="c-num" /><col class="c-num" /><col class="c-num" />
-      </colgroup>
-      <thead>
-        <tr>
-          <th>周</th><th>日期</th>
-          <th class="num">机台 (台)</th>
-          <th class="num">有产天 (天)</th>
-          <th class="num">稼动率 (%)</th>
-          <th class="num">速度 (m/min)</th>
-          <th class="num">产量 (m)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr class="week-row" onclick="window.location.href='Inland_Weekly_2026W39.html'" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){window.location.href='Inland_Weekly_2026W39.html';event.preventDefault();}"><td>2026-W39</td><td>2026-09-21 ~ 2026-09-27</td><td class="num">2</td><td class="num">7.0</td><td class="num">76.8%</td><td class="num">3.18</td><td class="num">641.1</td></tr><tr class="week-row" onclick="window.location.href='Inland_Weekly_2026W40.html'" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){window.location.href='Inland_Weekly_2026W40.html';event.preventDefault();}"><td>2026-W40</td><td>2026-09-28 ~ 2026-10-04</td><td class="num">2</td><td class="num">7.0</td><td class="num">79.0%</td><td class="num">3.03</td><td class="num">644.5</td></tr><tr class="week-row" onclick="window.location.href='Inland_Weekly_2026W41.html'" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){window.location.href='Inland_Weekly_2026W41.html';event.preventDefault();}"><td>2026-W41</td><td>2026-10-05 ~ 2026-10-11</td><td class="num">2</td><td class="num">7.0</td><td class="num">87.0%</td><td class="num">2.96</td><td class="num">788.6</td></tr><tr class="week-row" onclick="window.location.href='Inland_Weekly_2026W42.html'" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){window.location.href='Inland_Weekly_2026W42.html';event.preventDefault();}"><td>2026-W42</td><td>2026-10-12 ~ 2026-10-18</td><td class="num">2</td><td class="num">7.0</td><td class="num">82.4%</td><td class="num">3.13</td><td class="num">883.7</td></tr><tr class="week-row project-start" title="项目开始周" onclick="window.location.href='Inland_Weekly_2026W43.html'" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){window.location.href='Inland_Weekly_2026W43.html';event.preventDefault();}"><td>2026-W43 (项目开始)</td><td>2026-10-19 ~ 2026-10-25</td><td class="num">2</td><td class="num">7.0</td><td class="num">87.8%</td><td class="num">2.99</td><td class="num">780.5</td></tr><tr class="week-row" onclick="window.location.href='Inland_Weekly_2026W44.html'" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){window.location.href='Inland_Weekly_2026W44.html';event.preventDefault();}"><td>2026-W44</td><td>2026-10-26 ~ 2026-11-01</td><td class="num">2</td><td class="num">6.0</td><td class="num">80.6%</td><td class="num">3.15</td><td class="num">625.7</td></tr><tr class="week-row" onclick="window.location.href='Inland_Weekly_2026W45.html'" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){window.location.href='Inland_Weekly_2026W45.html';event.preventDefault();}"><td>2026-W45</td><td>2026-11-02 ~ 2026-11-08</td><td class="num">2</td><td class="num">7.0</td><td class="num">81.3%</td><td class="num">2.96</td><td class="num">749.6</td></tr>
-      <tr class="week-row" onclick="window.location.href='Inland_Weekly_2026W46.html'" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){window.location.href='Inland_Weekly_2026W46.html';event.preventDefault();}"><td>2026-W46</td><td>2026-11-09 ~ 2026-11-15</td><td class="num">2</td><td class="num">7.0</td><td class="num">94.1%</td><td class="num">2.90</td><td class="num">636.0</td></tr><tr class="week-row" onclick="window.location.href='Inland_Weekly_2026W47.html'" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){window.location.href='Inland_Weekly_2026W47.html';event.preventDefault();}"><td>2026-W47</td><td>2026-11-16 ~ 2026-11-22</td><td class="num">2</td><td class="num">7.0</td><td class="num">80.0%</td><td class="num">2.66</td><td class="num">475.1</td></tr><tr class="week-row" onclick="window.location.href='Inland_Weekly_2026W48.html'" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){window.location.href='Inland_Weekly_2026W48.html';event.preventDefault();}"><td>2026-W48</td><td>2026-11-23 ~ 2026-11-29</td><td class="num">2</td><td class="num">6.0</td><td class="num">79.0%</td><td class="num">2.95</td><td class="num">590.0</td></tr>
-<tr class="week-row" onclick="window.location.href='Inland_Weekly_2026W49.html'" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){window.location.href='Inland_Weekly_2026W49.html';event.preventDefault();}"><td>2026-W49</td><td>2026-11-30 ~ 2026-12-06</td><td class="num">2</td><td class="num">7.0</td><td class="num">74.9%</td><td class="num">2.78</td><td class="num">462.5</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="foot">数据源：Production_Markers 2026年9月–2026年12月 · 稼动率金标准=machine_use_daily.json（周度 Algopex MU 展开到日）+ machine_use_monthly.json · Markers 文件数 10；W49 已排除12月 Markers 第101行异常记录</p>
+<h1>Inland生产周报目录（2026-09-21 ~ 2026-12-20）</h1>
+<p class="lede">按生产日志与 Algopex 数据生成；双机台 23MR6922（1号裁床）/ 23MR6923（2号裁床）。</p>
+<div class="panel">
+<table>
+<colgroup>
+<col class="c-week"/>
+<col class="c-date"/>
+<col class="c-num"/><col class="c-num"/><col class="c-num"/><col class="c-num"/><col class="c-num"/>
+</colgroup>
+<thead>
+<tr>
+<th>周</th><th>日期</th>
+<th class="num">机台 (台)</th>
+<th class="num">有产天 (天)</th>
+<th class="num">稼动率 (%)</th>
+<th class="num">速度 (m/min)</th>
+<th class="num">产量 (m)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="week-row"><td><a aria-label="查看2026年第39周报告" class="week-link" href="Inland_Weekly_2026W39.html">2026-W39</a></td><td>2026-09-21 ~ 2026-09-27</td><td class="num">2</td><td class="num">7</td><td class="num">76.8%</td><td class="num">3.18</td><td class="num">641.1</td></tr><tr class="week-row"><td><a aria-label="查看2026年第40周报告" class="week-link" href="Inland_Weekly_2026W40.html">2026-W40</a></td><td>2026-09-28 ~ 2026-10-04</td><td class="num">2</td><td class="num">7</td><td class="num">79.0%</td><td class="num">3.03</td><td class="num">644.5</td></tr><tr class="week-row"><td><a aria-label="查看2026年第41周报告" class="week-link" href="Inland_Weekly_2026W41.html">2026-W41</a></td><td>2026-10-05 ~ 2026-10-11</td><td class="num">2</td><td class="num">7</td><td class="num">87.0%</td><td class="num">2.96</td><td class="num">788.6</td></tr><tr class="week-row"><td><a aria-label="查看2026年第42周报告" class="week-link" href="Inland_Weekly_2026W42.html">2026-W42</a></td><td>2026-10-12 ~ 2026-10-18</td><td class="num">2</td><td class="num">7</td><td class="num">82.4%</td><td class="num">3.13</td><td class="num">883.7</td></tr><tr class="week-row project-start"><td><a aria-label="查看2026年第43周报告" class="week-link" href="Inland_Weekly_2026W43.html">2026-W43</a> <span class="project-start-badge">项目开始周</span></td><td>2026-10-19 ~ 2026-10-25</td><td class="num">2</td><td class="num">7</td><td class="num">87.8%</td><td class="num">2.99</td><td class="num">780.5</td></tr><tr class="week-row"><td><a aria-label="查看2026年第44周报告" class="week-link" href="Inland_Weekly_2026W44.html">2026-W44</a></td><td>2026-10-26 ~ 2026-11-01</td><td class="num">2</td><td class="num">6</td><td class="num">80.6%</td><td class="num">3.15</td><td class="num">625.7</td></tr><tr class="week-row"><td><a aria-label="查看2026年第45周报告" class="week-link" href="Inland_Weekly_2026W45.html">2026-W45</a></td><td>2026-11-02 ~ 2026-11-08</td><td class="num">2</td><td class="num">7</td><td class="num">81.3%</td><td class="num">2.96</td><td class="num">749.6</td></tr><tr class="week-row"><td><a aria-label="查看2026年第46周报告" class="week-link" href="Inland_Weekly_2026W46.html">2026-W46</a></td><td>2026-11-09 ~ 2026-11-15</td><td class="num">2</td><td class="num">7</td><td class="num">94.1%</td><td class="num">2.90</td><td class="num">636.0</td></tr><tr class="week-row"><td><a aria-label="查看2026年第47周报告" class="week-link" href="Inland_Weekly_2026W47.html">2026-W47</a></td><td>2026-11-16 ~ 2026-11-22</td><td class="num">2</td><td class="num">7</td><td class="num">80.0%</td><td class="num">2.66</td><td class="num">475.1</td></tr><tr class="week-row"><td><a aria-label="查看2026年第48周报告" class="week-link" href="Inland_Weekly_2026W48.html">2026-W48</a></td><td>2026-11-23 ~ 2026-11-29</td><td class="num">2</td><td class="num">6</td><td class="num">79.0%</td><td class="num">2.95</td><td class="num">590.0</td></tr><tr class="week-row"><td><a aria-label="查看2026年第49周报告" class="week-link" href="Inland_Weekly_2026W49.html">2026-W49</a></td><td>2026-11-30 ~ 2026-12-06</td><td class="num">2</td><td class="num">7</td><td class="num">74.9%</td><td class="num">2.78</td><td class="num">462.5</td></tr><tr class="week-row"><td><a aria-label="查看2026年第50周报告" class="week-link" href="Inland_Weekly_2026W50.html">2026-W50</a></td><td>2026-12-07 ~ 2026-12-13</td><td class="num">2</td><td class="num">5</td><td class="num">76.6%</td><td class="num">2.79</td><td class="num">381.4</td></tr><tr class="week-row"><td><a aria-label="查看2026年第51周报告" class="week-link" href="Inland_Weekly_2026W51.html">2026-W51</a></td><td>2026-12-14 ~ 2026-12-20</td><td class="num">2</td><td class="num">6</td><td class="num">78.0%</td><td class="num">2.75</td><td class="num">408.9</td></tr></tbody>
+</table>
+</div>
+<p class="foot">数据源：Algopex Per Cutter 金标准截图（12/14–12/19）及 Production Markers 工时。W51 双机 MU 按各机净裁剪时间/推算Available加权后取双机平均；速度和产量按双机算术平均，沿用前序 index 口径。12/20无生产，12/21不纳入W51。W45/W47为Markers重建版。</p>
 </div>
 </body>
 </html>
